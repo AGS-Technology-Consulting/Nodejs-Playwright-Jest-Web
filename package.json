@@ -1,0 +1,51 @@
+{
+  "name": "playwright-pom-framework",
+  "version": "1.0.0",
+  "description": "Professional Playwright Automation Framework with Page Object Model",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --detectOpenHandles --forceExit",
+    "test:headed": "HEADLESS=false jest --detectOpenHandles --forceExit",
+    "test:ci": "jest --ci --detectOpenHandles --forceExit",
+    "test:chromium": "BROWSER=chromium jest --detectOpenHandles --forceExit",
+    "test:firefox": "BROWSER=firefox jest --detectOpenHandles --forceExit",
+    "test:webkit": "BROWSER=webkit jest --detectOpenHandles --forceExit",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report",
+    "allure:serve": "allure serve allure-results",
+    "clean": "rm -rf allure-results allure-report screenshots/*.png test-results logs/*.log"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "page-object-model",
+    "pom",
+    "e2e",
+    "jest"
+  ],
+  "author": "Pravin Gamit",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.1",
+    "@types/jest": "^29.5.12",
+    "allure-commandline": "^2.29.0",
+    "jest": "^29.7.0",
+    "jest-allure2-reporter": "^2.0.0-beta.11",
+    "jest-html-reporter": "^3.10.2"
+  },
+  "dependencies": {
+    "@playwright/browser-chromium": "^1.40.1",
+    "@playwright/browser-firefox": "^1.40.1",
+    "@playwright/browser-webkit": "^1.40.1",
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.5",
+    "fs-extra": "^11.2.0",
+    "playwright": "^1.40.1",
+    "winston": "^3.11.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
